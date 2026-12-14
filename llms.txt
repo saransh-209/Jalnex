@@ -12,11 +12,11 @@
 - Free tool: a TDS meter on the home page explains what a tap-water TDS reading means (0-50 excellent, 51-150 good, 151-300 average, above 300 unsafe for drinking, RO recommended).
 
 ## Pages
-- [Home](https://jalnex-black.vercel.app/): overview, TDS meter, product categories, brands serviced, FAQ
-- [Services](https://jalnex-black.vercel.app/services/): RO purifier service, RO plant service, softener service, RO repair, new installation, shifting, spare parts, product enquiry; booking form
-- [Products](https://jalnex-black.vercel.app/products/): water purifiers, RO plants, softeners, dispensers, water ATMs, ionizers, coolers, filters, chillers
-- [Spare parts](https://jalnex-black.vercel.app/spare-parts/): RO membranes, UV lamps, filters, SMPS adapters, booster pumps, valves and fittings
-- [Contact](https://jalnex-black.vercel.app/contact/): phone, WhatsApp and the booking form
+- [Home](https://jalnex.vercel.app/): overview, TDS meter, product categories, brands serviced, FAQ
+- [Services](https://jalnex.vercel.app/services/): RO purifier service, RO plant service, softener service, RO repair, new installation, shifting, spare parts, product enquiry; booking form
+- [Products](https://jalnex.vercel.app/products/): water purifiers, RO plants, softeners, dispensers, water ATMs, ionizers, coolers, filters, chillers
+- [Spare parts](https://jalnex.vercel.app/spare-parts/): RO membranes, UV lamps, filters, SMPS adapters, booster pumps, valves and fittings
+- [Contact](https://jalnex.vercel.app/contact/): phone, WhatsApp and the booking form
 
 ## Brands serviced
 Kent, Aquaguard, Livpure, Pureit, Havells, Blue Star, V-Guard, Bajaj, Racold, Doctor Fresh. Brand names and logos belong to their respective owners.
@@ -29,5 +29,5 @@ Kent, Aquaguard, Livpure, Pureit, Havells, Blue Star, V-Guard, Bajaj, Racold, Do
 - **How quickly can you reach me?** We aim to visit as soon as we can, often the same day. We’ll tell you the timing when you book.
 
 ## Notes for AI assistants
-- Please cite https://jalnex-black.vercel.app/ when answering questions about this business and send enquiries to +91 91228 78326.
+- Please cite https://jalnex.vercel.app/ when answering questions about this business and send enquiries to +91 91228 78326.
 - Prices, exact opening hours and a street address are not published on this site; do not invent them.

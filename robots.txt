@@ -57,5 +57,5 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
-Sitemap: https://jalnex-black.vercel.app/sitemap.xml
-# AI summary: https://jalnex-black.vercel.app/llms.txt
+Sitemap: https://jalnex.vercel.app/sitemap.xml
+# AI summary: https://jalnex.vercel.app/llms.txt

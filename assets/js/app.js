@@ -20,6 +20,17 @@ sel.addEventListener("change",function(){pick(sel.value)});pick(hid.value)})();
 (function(){var mq=$(".mq"),t=$(".mqt");if(!mq||!t||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
 var c=t.cloneNode(true);$$("li",c).forEach(function(l){l.setAttribute("aria-hidden","true");$$("img",l).forEach(function(i){i.alt="";i.removeAttribute("loading")})});
 t.insertAdjacentHTML("beforeend",c.innerHTML);mq.classList.add("on")})();
+/* install the site as an app */
+(function(){var box=$("#getApp"),btn=$("#appBtn"),note=$("#appNote");if(!btn)return;var dp=null;
+var standalone=window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;if(standalone){box.hidden=true;return}
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e});
+window.addEventListener("appinstalled",function(){box.hidden=true});
+function help(){var ua=navigator.userAgent||"";
+if(/iPhone|iPad|iPod/i.test(ua))return "On iPhone: tap the Share button, then choose “Add to Home Screen”.";
+if(/Android/i.test(ua))return "Tap the ⋮ menu in your browser, then choose “Install app” or “Add to Home screen”.";
+return "Click the install icon in the address bar, or open the browser menu and choose “Install Jalnex”."}
+btn.addEventListener("click",function(){if(dp){dp.prompt();dp.userChoice.then(function(){dp=null});return}note.textContent=help();note.hidden=false})})();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}
 /* TDS meter */
 (function(){var sv=$("#tdsvg");if(!sv)return;var k=$("#tdk"),rp=$("#tdp"),rng=$("#tdr"),drag=false,v=320;
 var L=[{k:"Excellent",ic:"✅",t:"Water is Excellent",d:"TDS level is very low ({v} ppm). Pure and safe for drinking.",b:"Ask us about your water"},{k:"Good",ic:"✅",t:"Water is Good to Drink",d:"TDS level is {v} ppm. Safe and ideal for daily use.",b:"Ask us about your water"},{k:"Average",ic:"⚠️",t:"Water is Average",d:"TDS level is {v} ppm. Generally safe, but not ideal. A purifier can improve the taste.",b:"Book a water test"},{k:"Unsafe",ic:"⚠️",t:"Water is Unsafe to Drink",d:"TDS level is too high ({v} ppm). It may contain harmful dissolved solids and is not suitable for direct drinking.",b:"Book a water test"}];
